@@ -1,4 +1,4 @@
-# CF Local Runner
+# Codeforces JavaScript Local Runner
 
 Run JavaScript solutions locally inside VS Code with Codeforces-style `readline()` and `print()` behavior.
 
