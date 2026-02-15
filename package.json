@@ -1,0 +1,62 @@
+{
+  "name": "cf-local-runner",
+  "displayName": "CF Local Runner",
+  "description": "Run JavaScript locally with Codeforces-style readline() and print().",
+  "version": "0.0.1",
+  "publisher": "ahmedaldiab",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onView:cfLocalRunner.view",
+    "onStartupFinished"
+  ],
+  "categories": [
+    "Other"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "cfLocalRunnerContainer",
+          "title": "CF Runner",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "cfLocalRunnerContainer": [
+        {
+          "type": "webview",
+          "id": "cfLocalRunner.view",
+          "name": "Local JS"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "CF Local Runner",
+      "properties": {
+        "cfLocal.timeoutMs": {
+          "type": "number",
+          "default": 2000,
+          "description": "Max execution time in milliseconds."
+        },
+        "cfLocal.maxOutputChars": {
+          "type": "number",
+          "default": 200000,
+          "description": "Max captured output size."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "watch": "tsc -w -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0"
+  }
+}
