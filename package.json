@@ -4,7 +4,7 @@
   "displayName": "Codeforces JavaScript Local Runner",
   "description": "Run JavaScript locally with Codeforces-style readline() and print().",
   "version": "0.0.2",
-  "icon": "images/MainLogo.png",
+  "icon": "media/MainLogo.png",
   "publisher": "ahmedaldiab",
   "engines": {
     "vscode": "^1.85.0"
