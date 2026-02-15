@@ -58,5 +58,13 @@
     "@types/node": "^20.0.0",
     "@types/vscode": "^1.85.0",
     "typescript": "^5.4.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AhmedAlDiab/Codeforces-JS-V8-Local-Runner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AhmedAlDiab/Codeforces-JS-V8-Local-Runner/issues"
+  },
+  "homepage": "https://github.com/AhmedAlDiab/Codeforces-JS-V8-Local-Runner#readme"
 }
