@@ -1,5 +1,6 @@
 {
   "name": "cf-local-runner",
+  "license": "MIT",
   "displayName": "CF Local Runner",
   "description": "Run JavaScript locally with Codeforces-style readline() and print().",
   "version": "0.0.1",
